@@ -36,7 +36,7 @@ const MarkdownEditor = forwardRef<MarkdownEditorHandle, MarkdownEditorProps>(
     }))
 
     return (
-      <div className="flex flex-1 flex-col overflow-hidden rounded-lg border border-white/10">
+      <div className="flex h-full flex-col overflow-hidden rounded-lg border border-white/10">
         <div className="border-b border-white/10 bg-bg-secondary px-3 py-1.5">
           <span className="text-xs font-medium uppercase tracking-wider text-text-secondary">
             {label}

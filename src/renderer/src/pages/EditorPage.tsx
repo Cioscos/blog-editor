@@ -174,7 +174,7 @@ export default function EditorPage({ allTags }: EditorPageProps) {
   )
 
   return (
-    <div className="flex h-full flex-col gap-3 overflow-hidden p-4">
+    <div className="flex h-full flex-col gap-3 overflow-y-auto p-4">
       <FrontmatterForm allTags={allTags} />
 
       <EditorToolbar
@@ -182,8 +182,8 @@ export default function EditorPage({ allTags }: EditorPageProps) {
         onFootnoteClick={() => setFootnoteOpen(true)}
       />
 
-      <div className="flex min-h-0 flex-1 gap-3">
-        <div className="flex-1" onFocus={() => setActiveEditor('it')}>
+      <div className="flex min-h-[300px] flex-1 gap-3">
+        <div className="min-w-0 flex-1" onFocus={() => setActiveEditor('it')}>
           <MarkdownEditor
             ref={itEditorRef}
             value={itContent}
@@ -191,7 +191,7 @@ export default function EditorPage({ allTags }: EditorPageProps) {
             label="Italian"
           />
         </div>
-        <div className="flex-1" onFocus={() => setActiveEditor('en')}>
+        <div className="min-w-0 flex-1" onFocus={() => setActiveEditor('en')}>
           <MarkdownEditor
             ref={enEditorRef}
             value={enContent}
